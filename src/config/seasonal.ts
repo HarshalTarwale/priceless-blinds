@@ -8,6 +8,6 @@ export const BLACK_FRIDAY_QUOTE_HREF = "/contact#quote";
 export const BLACK_FRIDAY_CTA_LABEL = "GET MY FREE QUOTE";
 
 // Seasonal backgrounds for all three home carousel slides.
-export const BLACK_FRIDAY_HERO_IMAGE = "/home/hero-black-friday.webp";
-export const BLACK_FRIDAY_WOODEN_HERO_IMAGE = "/home/hero-black-friday-wooden.webp";
-export const BLACK_FRIDAY_ROMAN_HERO_IMAGE = "/home/hero-black-friday-roman.webp";
+export const BLACK_FRIDAY_HERO_IMAGE = "/home/hero-roller-v2.webp";
+export const BLACK_FRIDAY_WOODEN_HERO_IMAGE = "/home/hero-wooden-v2.webp";
+export const BLACK_FRIDAY_ROMAN_HERO_IMAGE = "/home/hero-roman-v2.webp";

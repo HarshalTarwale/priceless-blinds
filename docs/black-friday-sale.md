@@ -51,15 +51,17 @@ Retired Halloween photographs remain as unused archived assets; the Halloween co
 
 ## Campaign images
 
-Generated with the built-in imagegen tool. Source images are 1672 × 941 pixels; project assets are converted to WebP quality 95 without upscaling. The carousel retains Next.js quality 90, preloading of the first slide, and responsive image sizing. Image positions favor the windows in narrow crops. Text is rendered as HTML, not embedded in the photographs.
+Refreshed on 9 December 2026 with the built-in imagegen tool. The current images are 1983 × 793 pixels, converted to WebP quality 90 without upscaling. Navy-charcoal walls, ivory fabrics, natural oak, and restrained brass coordinate with the site and campaign accents. The carousel retains Next.js quality 90, preloading of the first slide, and responsive image sizing. Image positions favor the windows in narrow crops. All existing text remains unchanged and is rendered as HTML, not embedded in the photographs. The exact current generation prompts are in [home-banner-prompts-v2.json](home-banner-prompts-v2.json).
 
 | Slide | Project asset | Resolution |
 | --- | --- | --- |
-| Made-to-measure blinds | `public/home/hero-black-friday.webp` | 1672 × 941 |
-| Wooden blinds | `public/home/hero-black-friday-wooden.webp` | 1672 × 941 |
-| Blinds for every style | `public/home/hero-black-friday-roman.webp` | 1672 × 941 |
+| Made-to-measure blinds | `public/home/hero-roller-v2.webp` | 1983 × 793 |
+| Wooden blinds | `public/home/hero-wooden-v2.webp` | 1983 × 793 |
+| Blinds for every style | `public/home/hero-roman-v2.webp` | 1983 × 793 |
 
-## Generation prompts
+## Original generation prompts (archived)
+
+The original `hero-black-friday*.webp` images remain available for rollback. The prompts below describe those original images, not the current refresh.
 
 ### Made-to-measure blinds
 
