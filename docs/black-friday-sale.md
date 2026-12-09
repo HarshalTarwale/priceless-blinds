@@ -31,16 +31,16 @@ To end the campaign:
 1. Set `BLACK_FRIDAY_THEME` to `false`.
 2. Run `npm run lint` and `npm run build`.
 3. Redeploy the updated build using the website's normal deployment process. For a self-hosted server, restart it with the new build.
-4. Confirm the announcement bar and footer sale line are gone, all three homepage slides use the regular photographs and copy, and the primary hero/header buttons are blue again. Confirm regular consultation buttons, newsletter panel, contact-page order, and form wording are restored. Check both a narrow mobile viewport and desktop.
+4. Confirm the announcement bar and footer sale line are gone, all three homepage slides retain the photographs listed below and show year-round copy, and the primary hero/header buttons are blue again. Confirm regular consultation buttons, newsletter panel, contact-page order, and form wording are restored. Check both a narrow mobile viewport and desktop.
 
-This restores the regular site, including `/home/home-img1.webp`, `/home/hero-bg.webp`, and `/home/home-img2.webp`. It does not re-enable Halloween. To activate Black Friday again, set the switch to `true` and rebuild/redeploy. This is a source-code switch, not an `.env` setting, and there is no automatic expiry.
+The homepage uses the same three carousel photographs year-round. To activate Black Friday again, set the source-code switch to `true` and rebuild/redeploy. The switch has no automatic expiry.
 
 ## Files
 
-- `src/config/seasonal.ts`: switch, campaign image paths, shared quote URL, and CTA label.
+- `src/config/seasonal.ts`: switch, shared quote URL, and CTA label.
 - `src/components/black-friday-decor.tsx`: announcement bar, sale tag icon, and decorative hero corners.
 - `src/app/layout.tsx`: conditional site-wide announcement.
-- `src/components/home/hero-section.tsx`: conditional photographs, sale headlines, badge, overlay, gold buttons, and decorations. Existing rotation, keyboard navigation, touch controls, focus/hover pause, and reduced-motion support are retained.
+- `src/components/home/hero-section.tsx`: year-round photographs and overlay, with conditional sale copy, badge, gold buttons, and decorations. Existing rotation, keyboard navigation, touch controls, focus/hover pause, and reduced-motion support are retained.
 - `src/components/site-footer.tsx`: conditional sale line and consultation link.
 - `src/components/site-header.tsx`: desktop and mobile quote buttons.
 - `src/components/contact-section.tsx`: campaign contact copy and three-step explanation.
