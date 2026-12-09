@@ -4,49 +4,41 @@ import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import {
-  BLACK_FRIDAY_HERO_IMAGE,
   BLACK_FRIDAY_CTA_LABEL,
   BLACK_FRIDAY_QUOTE_HREF,
-  BLACK_FRIDAY_ROMAN_HERO_IMAGE,
   BLACK_FRIDAY_THEME,
-  BLACK_FRIDAY_WOODEN_HERO_IMAGE,
 } from "../../config/seasonal";
 import { HeroBlackFridayDecor, SaleTagIcon } from "../black-friday-decor";
 
 // Keep each banner's image, copy, and collection link together for easy updates.
 const slides = [
   {
-    image: BLACK_FRIDAY_THEME ? BLACK_FRIDAY_HERO_IMAGE : "/home/home-img1.webp",
-    imagePosition: BLACK_FRIDAY_THEME ? "75% center" : "center",
-    title: BLACK_FRIDAY_THEME ? "Refresh Your Home." : "Quality Window Blinds",
-    subtitle: BLACK_FRIDAY_THEME ? "Start This Black Friday." : "Dublin, Ireland",
-    description: BLACK_FRIDAY_THEME
-      ? "Give your windows the finish they deserve. Choose beautiful made-to-measure blinds and let our Dublin team take care of the measuring and fitting. Get your free quote today."
-      : "Enhance your home or office with local made-to-measure blinds, crafted in a wide choice of colours, textures, and finishes, then professionally measured and fitted across Dublin.",
+    image: "/home/hero-roller-v2.webp",
+    title: "Refresh Your Home.",
+    subtitle: BLACK_FRIDAY_THEME ? "Start This Black Friday." : "Beautiful Blinds Made to Fit.",
+    description: "Give your windows the finish they deserve. Choose beautiful made-to-measure blinds and let our Dublin team take care of the measuring and fitting. Get your free quote today.",
     href: "/ireland-blinds-quality-blinds-in-dublin",
     linkLabel: "Explore Collections",
     label: "Made-to-measure blinds",
   },
   {
-    image: BLACK_FRIDAY_THEME ? BLACK_FRIDAY_WOODEN_HERO_IMAGE : "/home/hero-bg.webp",
-    imagePosition: BLACK_FRIDAY_THEME ? "75% center" : "65% center",
-    title: BLACK_FRIDAY_THEME ? "Bring Home the Warmth." : "Natural Warmth.",
-    subtitle: BLACK_FRIDAY_THEME ? "Choose Wooden Blinds." : "Timeless Wooden Blinds.",
+    image: "/home/hero-wooden-v2.webp",
+    title: "Bring Home the Warmth.",
+    subtitle: "Choose Wooden Blinds.",
     description: BLACK_FRIDAY_THEME
       ? "Rich wood finishes. Light just how you like it. Bring lasting character to your favourite room this Black Friday, with wooden blinds made to fit your windows."
-      : "Bring warmth and character to your space with made-to-measure wooden blinds. Explore beautiful finishes with flexible light control, expertly measured and fitted for your windows.",
+      : "Rich wood finishes. Light just how you like it. Bring lasting character to your favourite room with wooden blinds made to fit your windows.",
     href: "/wooden-blinds-in-dublin-ireland",
     linkLabel: "Explore Wooden Blinds",
     label: "Wooden blinds",
   },
   {
-    image: BLACK_FRIDAY_THEME ? BLACK_FRIDAY_ROMAN_HERO_IMAGE : "/home/home-img2.webp",
-    imagePosition: BLACK_FRIDAY_THEME ? "75% center" : "60% center",
-    title: BLACK_FRIDAY_THEME ? "A Fresh Look." : "Your Style.",
-    subtitle: BLACK_FRIDAY_THEME ? "For Every Room." : "Your Perfect Fit.",
+    image: "/home/hero-roman-v2.webp",
+    title: "A Fresh Look.",
+    subtitle: "For Every Room.",
     description: BLACK_FRIDAY_THEME
       ? "Soft Roman fabrics or sleek roller blinds: find the look that feels like home. Start your Black Friday refresh with expert advice and a free quote tailored to your windows."
-      : "From contemporary roller blinds to soft Roman fabrics, discover colours, textures, and styles to suit every room. Let our Dublin team help you find the right fit for your home.",
+      : "Soft Roman fabrics or sleek roller blinds: find the look that feels like home. Get expert advice and a free quote tailored to your windows.",
     href: "/ireland-blinds-quality-blinds-in-dublin",
     linkLabel: "Find Your Blinds",
     label: "Blinds for every style",
@@ -182,15 +174,10 @@ export function HeroSection() {
                 preload={index === 0}
                 quality={90}
                 sizes="(max-width: 767px) 1400px, (max-width: 1023px) 1100px, 100vw"
-                className="object-cover"
-                style={{ objectPosition: slide.imagePosition }}
+                className="object-cover object-[75%_center]"
               />
               <div
-                className={
-                  BLACK_FRIDAY_THEME
-                    ? "absolute inset-0 bg-[#0f0f0f]/65 md:bg-transparent md:bg-gradient-to-r md:from-[rgba(15,15,15,0.86)] md:via-[rgba(15,15,15,0.56)] md:to-[rgba(15,15,15,0.16)]"
-                    : "absolute inset-0 bg-gradient-to-r from-[rgba(0,24,37,0.82)] via-[rgba(0,24,37,0.62)] to-[rgba(0,24,37,0.2)]"
-                }
+                className="absolute inset-0 bg-[#0f0f0f]/65 md:bg-transparent md:bg-gradient-to-r md:from-[rgba(15,15,15,0.86)] md:via-[rgba(15,15,15,0.56)] md:to-[rgba(15,15,15,0.16)]"
               />
 
               <div className="relative mx-auto flex w-full max-w-[1440px] flex-col items-center px-5 pb-28 pt-12 text-center md:items-start md:px-12 md:pb-28 md:pt-20 md:text-left">
